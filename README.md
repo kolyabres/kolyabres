@@ -4,7 +4,7 @@ Fractional CTO for AI products, based in Wrocław, Poland.
 
 I co-founded two software companies, and both were acquired. Now I build Tracebrain and help founders with architecture, AI agents and engineering teams.
 
-**[See my projects, client reviews and experience](https://kolyabres.github.io/?utm_source=github&utm_medium=referral&utm_campaign=profile)**
+**[See my projects, client reviews and experience](https://kolyabres.github.io/?utm_source=github&utm_medium=referral&utm_campaign=profile)** · **[Book a call](https://calendar.app.google/TPz4eKehrm3MokmG7)**
 
 **Companies and products**
 
