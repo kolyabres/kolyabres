@@ -1,14 +1,25 @@
 # Mykola Breslavskyi
 
-Fractional CTO for AI products and data platforms, based in Wrocław, Poland.
+Fractional CTO for AI products, based in Wrocław, Poland.
 
-I help founders make sound technical decisions, build the right team and get AI into daily use. I co-founded two software companies, and both were acquired: Perfsol by Indeema, and Upsky by GigRadar.
+I co-founded two software companies, and both were acquired. Now I build Tracebrain and help founders with architecture, AI agents and engineering teams.
 
-**What I do**
+**[See my projects, client reviews and experience](https://kolyabres.github.io/?utm_source=github&utm_medium=referral&utm_campaign=profile)**
 
-- Fractional CTO and engineering team leadership
+**Companies and products**
+
+- [Tracebrain](https://tracebrain.app/): an AI data layer for companies. Founder, in alpha.
+- [Perun Dynamics](https://www.perundynamics.space/): electronics and test equipment for satellite thrusters. Founder, prototype stage.
+- [Upsky](https://upsky.ai/): an AI sales agent for agencies on Upwork. Acquired by GigRadar.
+- Perfsol: a software development company of about 50 people. Acquired by [Indeema](https://indeema.com/).
+
+**Services**
+
+- Fractional CTO
 - AI agents and automation
 - Data and cloud architecture
+- Engineering team leadership
+- AI adoption
 - Architecture and technical review
 
 **Public code**
@@ -16,4 +27,4 @@ I help founders make sound technical decisions, build the right team and get AI 
 - [claude-workflows](https://github.com/kolyabres/claude-workflows): shared GitHub workflow that has Claude review every pull request
 - [figma-mcp-demo](https://github.com/kolyabres/figma-mcp-demo): an agent that turns a Figma design into a landing page
 
-[Website](https://kolyabres.github.io) · [LinkedIn](https://www.linkedin.com/in/mikolabreslavskiy/) · [Upwork](https://www.upwork.com/freelancers/mykolabreslavskyi) · [X](https://x.com/kolyabres)
+[LinkedIn](https://www.linkedin.com/in/mikolabreslavskiy/) · [Upwork](https://www.upwork.com/freelancers/mykolabreslavskyi) · [X](https://x.com/kolyabres) · [Telegram channel, in Ukrainian](https://t.me/mykol_ai_daily)
