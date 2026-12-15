@@ -11,7 +11,7 @@ I co-founded two software companies, and both were acquired. Now I build Tracebr
 - [Tracebrain](https://tracebrain.app/): an AI data layer for companies. Founder, in alpha.
 - [Perun Dynamics](https://www.perundynamics.space/): electronics and test equipment for satellite thrusters. Founder, prototype stage.
 - [Upsky](https://upsky.ai/): an AI sales agent for agencies on Upwork. Acquired by GigRadar.
-- Perfsol: a software development company of about 50 people. Acquired by [Indeema](https://indeema.com/).
+- Perfsol: a software development company of about 50 people. Acquired by Indeema.
 
 **Services**
 
