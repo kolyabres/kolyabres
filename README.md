@@ -27,4 +27,4 @@ I co-founded two software companies, and both were acquired. Now I build Tracebr
 - [claude-workflows](https://github.com/kolyabres/claude-workflows): shared GitHub workflow that has Claude review every pull request
 - [figma-mcp-demo](https://github.com/kolyabres/figma-mcp-demo): an agent that turns a Figma design into a landing page
 
-[LinkedIn](https://www.linkedin.com/in/mikolabreslavskiy/) · [Upwork](https://www.upwork.com/freelancers/mykolabreslavskyi) · [X](https://x.com/kolyabres) · [Telegram channel, in Ukrainian](https://t.me/mykol_ai_daily)
+[LinkedIn](https://www.linkedin.com/in/mikolabreslavskiy/) · [Upwork](https://www.upwork.com/freelancers/mykolabreslavskyi) · [X](https://x.com/kolyabres) · [Instagram](https://www.instagram.com/kolyabres/) · [Telegram](https://t.me/kolyabres) · [Telegram channel, in Ukrainian](https://t.me/mykol_ai_daily)
